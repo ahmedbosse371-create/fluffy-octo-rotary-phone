@@ -22,10 +22,12 @@ jobs:
 
       - name: Extract project
         run: unzip -o TrapLifeLauncher_CloudBuild.zip -d .
+
       - name: Build APK
+        working-directory: TrapLifeLauncher_Android_Project
         run: gradle --no-daemon assembleDebug
 
       - uses: actions/upload-artifact@v4
         with:
           name: TrapLifeLauncher-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: TrapLifeLauncher_Android_Project/app/build/outputs/apk/debug/app-debug.apk
