@@ -29,7 +29,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -o "TrapLifeLauncher_CloudBuild (1).zip" -d extracted
+        run: unzip -o "TrapLifeLauncher_With_Video.zip" -d extracted
 
       - name: Build APK
         shell: bash
