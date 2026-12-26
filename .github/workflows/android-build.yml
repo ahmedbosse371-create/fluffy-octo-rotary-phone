@@ -21,8 +21,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -o TrapLifeLauncher_Android_Project.zip -d .
-
+        run: unzip -o TrapLifeLauncher_CloudBuild.zip -d .
       - name: Build APK
         run: gradle --no-daemon assembleDebug
 
